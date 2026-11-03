@@ -205,23 +205,88 @@ Create a function called sayHello that prints "Hello World".
 
 Call the function.
 
+*/
+
+const score = 10
+
+const grade = () => {
+    if (number => 90) {
+        return 'Excellent'
+    } else if (score => 70) {
+        return 'good'
+    } else if (score => 50) {
+        return 'passed'
+    } else {
+        return 'failed'
+    }
+}
+
+if (score => 90) {
+    console.log('amazing')
+} else if (score => 70) {
+    console.log('good')
+} else if (score => 50) {
+    console.log('passed')
+} else {
+    console.log('failed')
+}
+
+
+/*
+
 12. Function with parameters
 
 Create a function called greetUser.
 
 It should accept a name and print a greeting containing that name.
 
+*/
+
+const greetUser = (name) => {
+ console.log('hello' + name + '!')
+}
+
+function greetUser2(name) {
+    console.log(`Hello, ${name}`)
+}
+
+greetUser(Beniitta)
+
+
+/*
 13. Addition function
 
 Create a function called addNumbers.
 
 It should accept two numbers and return their sum.
 
+*/
+
+const addNumbers = (num1, num2) => {
+return num1 + num2
+}
+
+addNumbers(1, 2)
+console.log(addNumbers(1, 2))
+
+/*
+
 14. Arrow function
 
 Create an arrow function called multiply.
 
 It should accept two numbers and return their multiplication.
+
+*/
+
+const arrowFuncton = (num1, num2) => {
+return num1 * num2
+
+}
+
+console.log (arrowFuncton(1, 2))
+
+/*
 
 15. Function with conditions
 
