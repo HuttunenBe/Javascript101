@@ -1,0 +1,21 @@
+// Basic functions 
+
+function greet() {
+  console.log("Hello!");
+}
+
+greet();
+
+
+const greet = function () {
+  console.log("Hello!");
+};
+
+greet();
+
+
+const greet = () => {
+  console.log("Hello!");
+};
+
+greet();
