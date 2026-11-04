@@ -370,3 +370,13 @@ const doubleNumbers2 = arrayNumbers.map((number) => number * 2)
 Create an array containing different ages.
 
 Use filter() to create a new array containing only ages that are 18 or older.
+
+*/
+
+const ages = [10, 20, 30, 40, 50]
+
+const adults = ages.filter((age) => {
+    return age >= 18;
+})
+
+console.log(adults)
