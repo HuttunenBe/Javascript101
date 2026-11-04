@@ -294,12 +294,25 @@ Create a function called checkAge.
 
 It should accept an age and return whether the person is an adult or a minor.
 Part 4: Arrays and loops
+
+
 16. Create an array
 
 Create an array containing five of your favourite foods.
 
 Print the first and last items.
 
+*/
+
+const array1 = ['banana', 'mandarin', 'apples', 'pears'
+]
+
+console.log(array1[0])
+console.log(array1[4])
+console.log(array1[array1.length - 1])
+console.log(array1[array1.length - 1])
+
+/*
 17. Add and remove items
 
 Create an array containing three fruits.
@@ -308,17 +321,49 @@ Add another fruit and then remove the last fruit.
 
 Print the updated array.
 
+*/
+const fruits = ['banana', 'apple', 'mandarin', 'kiwi']
+
+fruits.push('mango') // to the end of array 
+fruits.pop() // removes last 
+
+console.log(fruits)
+
+
+/*
+
+
 18. For loop
 
 Create an array containing five names.
 
 Use a for loop to print every name.
 
+*/
+const nameArray = ['john', 'mat', 'andrew']
+
+for (let i = 0; i < names.length; i++){
+    console.log(names[i])
+}
+
+/*
+
 19. Use map()
 
 Create an array containing five numbers.
 
 Use map() to create a new array where every number is multiplied by 2.
+
+*/
+
+const arrayNumbers = [2, 3, 4, 1, 4]
+
+const doubleNumbers = arrayNumbers.map((number) => {
+    return number * 2
+})
+
+const doubleNumbers2 = arrayNumbers.map((number) => number * 2)
+/*
 
 20. Use filter()
 
