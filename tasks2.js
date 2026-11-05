@@ -110,6 +110,13 @@ Print an appropriate message.
 
 */
 
+const age2 = 20;
+
+if (age2 >= 18) {
+  console.log('Can vote')
+} else {
+  console.log('Cannot vote')
+}
 
 /*
 
@@ -120,6 +127,15 @@ Create two variables containing different numbers.
 Use an if/else statement to print which number is bigger.
 
 */
+
+const number1 = 10
+const number2 = 33
+
+if (number1 > number2) {
+  console.log("Number1 is bigger")
+} else {
+  console.log('Number 2 is bigger')
+}
 
 
 /*
@@ -135,6 +151,16 @@ Check whether both match your chosen username and password.
 Print "Login successful" or "Incorrect details".
 
 */
+
+const password = 'password'
+const username = 'username'
+
+if (password === password && username === username) {
+  console.log('Login succesfull')
+} else {
+console.log('Login denied')
+}
+
 
 
 /*
