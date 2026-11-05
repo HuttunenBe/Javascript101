@@ -87,6 +87,16 @@ Check the temperature:
 
 */
 
+const temperature = 30;
+
+if (temperature > 25) {
+  console.log ("It's hot")
+} else if (temperature > 14 && temperature < 26) {
+  console.log ("It's warm")
+} else {
+console.log ("It's cold")
+}
+
 
 /*
 
