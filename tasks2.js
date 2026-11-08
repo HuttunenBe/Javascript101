@@ -209,6 +209,11 @@ It should accept two numbers and return their multiplication.
 
 */
 
+function multiply(num1, num2) {
+  console.log (num1 * num2)
+}
+
+multiply (1,2)
 
 /*
 
@@ -223,6 +228,11 @@ Print:
 
 */
 
+const greetPerson = (name, age) => {
+console.log(`Hello ${name} you are ${age}`)
+}
+
+greetPerson('Bert', 10)
 
 /*
 
