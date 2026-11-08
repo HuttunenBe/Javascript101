@@ -314,6 +314,11 @@ console.log(countries[2])
 
 /*
 
+
+
+
+
+
 38. Add items
 
 Create an array containing three colours.
@@ -324,6 +329,12 @@ Print the updated array.
 
 */
 
+const colors = ['red', 'blue', 'yellow'
+]
+
+colors.push('purple', 'orange')
+
+console.log(colors)
 
 /*
 
@@ -337,6 +348,9 @@ Print the updated array.
 
 */
 
+const fruits = ['banana', 'apple', 'mardarin', 'pear', 'ananas']
+
+fruits.pop()
 
 /*
 
@@ -349,3 +363,7 @@ Use .includes() to check whether a particular name exists in the array.
 Print the result.
 
 */
+
+const names = ['John', 'Wick', 'Daisy', 'Joao', 'Ben']
+
+console.log(names.includes('John'))
