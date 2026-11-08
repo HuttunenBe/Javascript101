@@ -7,7 +7,7 @@ Create three variables:
 - Your favourite colour
 Print all three using console.log().*/
 
-let name = 'John'
+let name = 'John' 
 let age = 24
 let favouriteColour = 'blue'
 
