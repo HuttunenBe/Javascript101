@@ -236,6 +236,11 @@ greetPerson('Bert', 10)
 
 /*
 
+
+
+
+
+
 34. Adult checker
 
 Create a function called checkAge.
@@ -247,6 +252,16 @@ Return:
 - "Minor" if the age is below 18.
 
 */
+
+function checkAge (age) {
+  if (age >= 18) {
+  return 'Adult'
+  } else {
+    return 'Minor'
+}
+}
+
+checkAge(15)
 
 
 /*
@@ -261,6 +276,11 @@ For example, 5 should return 25.
 
 */
 
+const squareNumber = (num) => {
+return num * num
+}
+
+console.log(squareNumber(4))
 
 /*
 
@@ -273,6 +293,11 @@ Print how many items are in the array using .length.
 */
 
 
+const animals = ['lion', 'zebra', 'dog']
+
+console.log(animals.length)
+
+
 /*
 
 37. Find an item
@@ -283,6 +308,9 @@ Print the third country using its index.
 
 */
 
+const countries = ['Finland', 'Portugal', 'Sweden']
+
+console.log(countries[2])
 
 /*
 
