@@ -170,10 +170,15 @@ console.log('Login denied')
 Create a variable called price.
 
 If the price is 100 or more, give the customer a 10% discount.
-
-Print the final price.
-
 */
+const price = 100
+
+if (price >= 100) {
+  price = price * 0.9
+} 
+
+console.log(price)
+
 
 
 /*
@@ -188,6 +193,11 @@ Call the function and print the result.
 
 */
 
+const subtractNumbers = (num1, num2) => {
+return num1 - num2
+}
+
+subtractNumbers(10,8)
 
 /*
 
