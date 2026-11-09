@@ -1,0 +1,58 @@
+// 1. Create a function called greetUser that prints 'Hello!' when called.
+
+
+// 2. Create greetPerson that accepts a name and prints a greeting.
+
+
+// 3. Create addNumbers that accepts two numbers and returns their sum.
+
+
+// 4. Create subtractNumbers that accepts two numbers and returns their difference.
+
+
+// 5. Create multiplyNumbers that accepts two numbers and returns their product.
+
+
+// 6. Create divideNumbers that accepts two numbers and returns their quotient.
+
+
+// 7. Create calculateArea that accepts width and height and returns the area.
+
+
+// 8. Create isAdult that accepts an age and returns a boolean.
+
+
+// 9. Create isEven that accepts a number and returns true when it is even.
+
+
+// 10. Create getFullName that accepts a first name and last name and returns the full name.
+
+
+// 11. Create getInitials that returns the initials of a first name and last name.
+
+
+// 12. Create convertToMinutes that accepts hours and returns minutes.
+
+
+// 13. Create calculateDiscount that accepts a price and percentage and returns the discounted price.
+
+
+// 14. Create getLargerNumber that accepts two numbers and returns the larger one.
+
+
+// 15. Create a function with a default parameter for a user's country.
+
+
+// 16. Create an arrow function that accepts a name and returns a greeting.
+
+
+// 17. Create a function expression that accepts a number and returns its square.
+
+
+// 18. Create countCharacters that accepts a string and returns its length.
+
+
+// 19. Create getFirstItem that accepts an array and returns its first item.
+
+
+// 20. Create calculateAverage that accepts three numbers and returns their average.

@@ -1,0 +1,58 @@
+// 1. Compare two numbers using ==.
+
+
+// 2. Compare two numbers using ===.
+
+
+// 3. Compare the number 5 with the string '5' using ==.
+
+
+// 4. Compare the number 5 with the string '5' using ===.
+
+
+// 5. Check whether one number is greater than another.
+
+
+// 6. Check whether one number is less than another.
+
+
+// 7. Check whether two strings are equal using ===.
+
+
+// 8. Check whether two different strings are not equal.
+
+
+// 9. Check whether a person's age is at least 18.
+
+
+// 10. Check whether a product price is less than 50.
+
+
+// 11. Check whether a score is greater than or equal to 50.
+
+
+// 12. Check whether a temperature is below zero.
+
+
+// 13. Compare two ages and print the result.
+
+
+// 14. Compare != and !== using a number and a numeric string.
+
+
+// 15. Check whether a number is between 10 and 20 inclusive.
+
+
+// 16. Check whether a password matches a saved password.
+
+
+// 17. Check whether a name contains more than five characters.
+
+
+// 18. Compare two product prices to find out whether the first is cheaper.
+
+
+// 19. Check whether a year is greater than 2000.
+
+
+// 20. Check whether a person meets a minimum age requirement for driving.
