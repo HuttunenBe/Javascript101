@@ -1,4 +1,3 @@
-
 /*
 
 41. Remove whitespace
@@ -12,9 +11,9 @@ Print the result.
 
 */
 
-const mySentence = '    Hello     '
+const mySentence = "    Hello     ";
 
-console.log(mySentence.trim())
+console.log(mySentence.trim());
 
 /*
 
@@ -27,10 +26,9 @@ Use .charAt() to print the first character.
 
 */
 
-const myWord = 'word'
+const myWord = "word";
 
-console.log(myWord.charAt(0))
-
+console.log(myWord.charAt(0));
 
 /*
 
@@ -47,10 +45,9 @@ Print the updated sentence.
 
 */
 
-const sentence = 'I love cats'
+const sentence = "I love cats";
 
-console.log(sentence.replace('cats', 'dogs'))
-
+console.log(sentence.replace("cats", "dogs"));
 
 /*
 
@@ -65,9 +62,9 @@ Print the result.
 
 */
 
-const email = 'email@email.com'
+const email = "email@email.com";
 
-console.log(email.startsWith('email'))
+console.log(email.startsWith("email"));
 
 /*
 
@@ -80,6 +77,9 @@ Use .repeat() to print that word three times.
 
 */
 
+const word = "word";
+
+console.log(word.repeat(3));
 
 /*
 
@@ -97,6 +97,15 @@ Print an appropriate message.
 
 */
 
+const number = 10;
+
+if (number > 0) {
+  console.log("positive");
+} else if (number < 0) {
+  console.log("negative");
+} else {
+  console.log("zero");
+}
 
 /*
 
@@ -113,7 +122,6 @@ Check the grade:
 
 */
 
-
 /*
 
 48. Password length
@@ -129,6 +137,13 @@ Print:
 
 */
 
+const password = 'password1234'
+
+if (password.length >= 8) {
+    console.log('great')
+} else {
+    console.log('not great')
+}
 
 /*
 
@@ -145,7 +160,6 @@ Check the weather:
 
 */
 
-
 /*
 
 50. Compare three numbers
@@ -157,6 +171,17 @@ Use conditionals to find and print the biggest number.
 
 */
 
+const num1 = 1
+const num2 = 2 
+const num3 = 3
+
+if (num1 > num2 && num1 > num3) {
+  console.log('Number 1 is biggest')
+} else if (num2 > num1 && num2> num3) {
+  console.log('Number 2 is biggest')
+} else {
+  console.log('Number 3 is biggest')
+}
 
 /*
 
@@ -171,6 +196,12 @@ It should:
 
 
 */
+
+const divideNumbers = (num1, num2) => {
+return num1 / num2
+}
+
+console.log(divideNumbers(1, 2))
 
 
 /*
@@ -187,7 +218,6 @@ Hint: Use the % operator.
 
 
 */
-
 
 /*
 
@@ -206,7 +236,6 @@ Call the function and print the result.
 
 */
 
-
 /*
 
 54. Calculate discount
@@ -221,7 +250,6 @@ Otherwise, return the original price.
 
 
 */
-
 
 /*
 
@@ -240,7 +268,6 @@ Return the result and print it.
 
 */
 
-
 /*
 
 56. Create an array of numbers
@@ -252,7 +279,6 @@ Use a for loop to print every number in the array.
 
 */
 
-
 /*
 
 57. Find the last item
@@ -263,7 +289,6 @@ Print the last item using .length and its index.
 
 
 */
-
 
 /*
 
@@ -278,7 +303,6 @@ Print the updated array.
 
 */
 
-
 /*
 
 59. Add an item to the beginning
@@ -291,7 +315,6 @@ Print the updated array.
 
 
 */
-
 
 /*
 
