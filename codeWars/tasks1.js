@@ -2,18 +2,17 @@
 
 Implement a function which convert the given boolean value into its string representation.*/
 
-
 const boolean = (value) => {
-    return String(boolean)
-}
+  return String(boolean);
+};
 
-console.log(boolean(true))
+console.log(boolean(true));
 
 const boolenToString = (value) => {
-    return boolean.toString()
-} 
+  return boolean.toString();
+};
 
-console.log(boolean(false))
+console.log(boolean(false));
 
 /*
 Keep up the hoop
@@ -25,17 +24,15 @@ Write a program where Alex can input (n) how many times the hoop goes round and 
 If Alex gets 10 or more hoops, return the string "Great, now move on to tricks".
 If he doesn't get 10 hoops, return the string "Keep at it until you get it".*/
 
-
 const hoop = (times) => {
-    if (times >= 10) {
-    console.log('Great job')
-    } else {
-        console.log('Keep on going')
-}
-}
+  if (times >= 10) {
+    console.log("Great job");
+  } else {
+    console.log("Keep on going");
+  }
+};
 
-hoop(11)
-
+hoop(11);
 
 /*Century From Year
 Introduction
@@ -51,9 +48,8 @@ Examples
 2000 --> 20
 2742 --> 28*/
 
-function century (year) {
-    return Math.ceil(century / 100)
-    
+function century(year) {
+  return Math.ceil(century / 100);
 }
 
-console.log(century(1200))
+console.log(century(1200));
