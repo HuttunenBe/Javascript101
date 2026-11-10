@@ -42,6 +42,11 @@ Print the variable.
 
 
 */
+
+const age2 = 30;
+
+console.log(age2);
+
 /*
 
 Create a variable called age.
@@ -53,6 +58,9 @@ Print the variable.
 
 */
 
+const age3 = 30;
+
+console.log(age3);
 
 /*
 
@@ -67,6 +75,9 @@ Print the variable.
 
 */
 
+const country = "USA";
+
+console.log(country);
 
 /*
 
@@ -84,6 +95,13 @@ Print all three variables.
 
 */
 
+const firstName = "John";
+const lastName = "Doe";
+const city = "New York";
+
+console.log(firstName);
+console.log(lastName);
+console.log(city);
 
 /*
 
