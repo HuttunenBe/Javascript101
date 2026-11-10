@@ -1,4 +1,3 @@
-
 /*
 
 1. Create a string
@@ -10,9 +9,9 @@ Print its data type using typeof.
 
 */
 
-const name = "John Wick"
+const name = "John Wick";
 
-console.log(typeof name)
+console.log(typeof name);
 
 /*
 
@@ -27,8 +26,7 @@ Use typeof to print its data type.
 
 const age = 20;
 
-console.log(typeof age)
-
+console.log(typeof age);
 
 /*
 
@@ -41,9 +39,9 @@ Print its data type using typeof.
 
 */
 
-const isOnline = true
+const isOnline = true;
 
-console.log(typeof isOnline)
+console.log(typeof isOnline);
 
 /*
 
@@ -58,10 +56,9 @@ Print the variable and its data type.
 
 */
 
-let undefined 
+let undefined;
 
-console.log(undefined)
-
+console.log(undefined);
 
 /*
 
@@ -74,9 +71,9 @@ Print the variable.
 
 */
 
-var userAdress = null
+var userAdress = null;
 
-console.log(userAdress)
+console.log(userAdress);
 
 /*
 
@@ -95,6 +92,15 @@ Use typeof to print each data type.
 
 */
 
+const name1 = "John Wick";
+const age1 = 20;
+const isStudent = true;
+const city = "New York";
+
+console.log(typeof name1);
+console.log(typeof age1);
+console.log(typeof isStudent);
+console.log(typeof city);
 
 /*
 
@@ -109,6 +115,9 @@ Print the result.
 
 */
 
+const fruits = ["apple", "banana", "orange", "grape", "mango"];
+
+console.log(typeof fruits);
 
 /*
 
@@ -124,6 +133,9 @@ Use typeof to check its data type.
 
 */
 
+const person = { name: "John", age: 11, city: "New York" };
+
+console.log(typeof person);
 
 /*
 
@@ -140,6 +152,11 @@ Print the results.
 
 */
 
+const firstNumber = 10;
+const secondNumber = "10";
+
+console.log(typeof firstNumber);
+console.log(typeof secondNumber);
 
 /*
 
@@ -156,6 +173,12 @@ Print the result and its data type.
 
 */
 
+const num4 = 10;
+const num5 = 11;
+
+const compare = num4 === num5;
+
+console.log(typeof compare);
 
 /*
 
@@ -168,6 +191,9 @@ Print the variable and its length.
 
 */
 
+const message = "";
+
+console.log(message.length);
 
 /*
 
@@ -180,6 +206,9 @@ Print the array and its data type.
 
 */
 
+const shoppingList = [];
+
+console.log(typeof shoppingList);
 
 /*
 
@@ -192,6 +221,9 @@ Print the object and its data type.
 
 */
 
+const user = {};
+
+console.log(typeof user);
 
 /*
 
@@ -206,6 +238,11 @@ Use typeof to check the result.
 
 */
 
+const num6 = 6;
+const num7 = 7;
+
+const total = num6 + num7;
+console.log(total);
 
 /*
 
@@ -220,6 +257,12 @@ Print the result.
 
 */
 
+const name2 = "Anna";
+const name3 = "Maria";
+
+const same = name2 === name3;
+
+console.log(same);
 
 /*
 
@@ -234,6 +277,11 @@ Print both values and their data types.
 
 */
 
+const isLoggedIn = true;
+const isAdmin = false;
+
+console.log(typeof isLoggedIn);
+console.log(typeof isAdmin);
 
 /*
 
@@ -250,7 +298,9 @@ Print the array.
 
 */
 
+const mixedArray = ["Hello", 10, true, null];
 
+console.log(mixedArray);
 /*
 
 18. Identify data types
@@ -269,6 +319,17 @@ Observe the result for null.
 
 */
 
+const str = "Hello";
+const num = 10;
+const bool = true;
+let undef;
+const nul = null;
+
+console.log(typeof str);
+console.log(typeof num);
+console.log(typeof bool);
+console.log(typeof undef);
+console.log(typeof nul);
 
 /*
 
@@ -284,6 +345,11 @@ Print each property's data type.
 
 */
 
+const products = { name: "John", price: 10, isAvailable: true };
+
+console.log(typeof products.name);
+console.log(typeof products.price);
+console.log(typeof products.isAvailable);
 
 /*
 
@@ -302,3 +368,15 @@ Print all the results.
 
 
 */
+
+const myName = "John Wick";
+const myAge = 20;
+const isLearningJS = true;
+const myFavNumber = 7;
+const myFavFoods = ["Pizza", "Burger", "Pasta"];
+
+console.log(typeof myName);
+console.log(typeof myAge);
+console.log(typeof isLearningJS);
+console.log(typeof myFavNumber);
+console.log(typeof myFavFoods);
