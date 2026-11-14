@@ -98,6 +98,11 @@ Print the result.
 
 */
 
+const num12 = 18;
+const num13 = 4;
+
+const remainder2 = num12 % num13;
+console.log(remainder2);
 
 /*
 
