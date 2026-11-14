@@ -12,6 +12,12 @@ Print the result.
 
 */
 
+const num1 = 10;
+const num2 = 5;
+
+const sum = num1 + num2;
+console.log(sum);
+
 
 /*
 
@@ -26,19 +32,21 @@ Print the result.
 
 */
 
+const num3 = 5;
+
+const difference = num1 - num3;
+console.log(difference);
 
 /*
 
 3. Multiplication
 
-Create two number variables.
-
-Use * to multiply them.
-
-Print the result.
-
-
 */
+const num5 = 10;
+const num4 = 5;
+
+const product = num5 * num4;
+console.log(product);
 
 
 /*
@@ -54,11 +62,33 @@ Print the result.
 
 */
 
+const num8 = 10;
+const num9 = 5;
+
+const divided = num8 / num9;
+console.log(divided);
 
 /*
 
 5. Modulus
 
+Create two number variables.
+
+Use % to calculate the remainder.
+
+Print the result.
+
+
+*/
+
+const num10 = 17;
+const num11 = 5;
+
+const remainder = num10 % num11;
+console.log(remainder);
+
+
+ /*
 Create two number variables.
 
 Use % to calculate the remainder.
