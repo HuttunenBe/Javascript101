@@ -10,41 +10,64 @@ console.log(num == num1);
 
 console.log(num === num1)
 
+
+
+
 // 3. Compare the number 5 with the string '5' using ==.
 
-
+console.log(5 == 5)
 
 // 4. Compare the number 5 with the string '5' using ===.
 
-
+console.log (5 === 5)
 // 5. Check whether one number is greater than another.
 
+console.log(4 < 5)
 
 // 6. Check whether one number is less than another.
 
+console.log(4 > 5)
 
 // 7. Check whether two strings are equal using ===.
 
+console.log('hello' === 'hello')
 
 // 8. Check whether two different strings are not equal.
 
+console.log('hello' != 'hello')
 
 // 9. Check whether a person's age is at least 18.
 
+const age = 20;
+console.log(age >= 18);
 
 // 10. Check whether a product price is less than 50.
 
+const price = 10;
+console.log(price < 50)
 
 // 11. Check whether a score is greater than or equal to 50.
 
+const score = 10;
+console.log(score >= 50)
 
 // 12. Check whether a temperature is below zero.
+
+const weather = 0
+console.log(weather < 0)
 
 
 // 13. Compare two ages and print the result.
 
+const age1 = 10;
+const age2 = 20;
+console.log(age1 === age2)
+
 
 // 14. Compare != and !== using a number and a numeric string.
+
+console.log(2 !== '2')
+console.log(2 != '2')
 
 
 // 15. Check whether a number is between 10 and 20 inclusive.
