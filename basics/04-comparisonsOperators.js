@@ -1,10 +1,17 @@
 // 1. Compare two numbers using ==.
 
+const num = 10 
+const num1 = 20;
+
+console.log(num == num1);
+
 
 // 2. Compare two numbers using ===.
 
+console.log(num === num1)
 
 // 3. Compare the number 5 with the string '5' using ==.
+
 
 
 // 4. Compare the number 5 with the string '5' using ===.

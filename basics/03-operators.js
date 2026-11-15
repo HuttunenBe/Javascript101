@@ -104,6 +104,11 @@ const num13 = 4;
 const remainder2 = num12 % num13;
 console.log(remainder2);
 
+
+
+
+
+
 /*
 
 6. Exponentiation
@@ -117,6 +122,10 @@ Print the result.
 
 */
 
+const num14 = 5;
+
+const power = num14 ** 2;
+console.log(power)
 
 /*
 
@@ -133,6 +142,10 @@ Print the result.
 
 */
 
+const price = 20;
+const quantity = 4; 
+
+const total = 20 * 4; 
 
 /*
 
@@ -148,6 +161,11 @@ Print the remaining amount.
 
 
 */
+
+const money = 100;
+const purchase = 35;
+
+const remaining = money - purchase;
 
 
 /*
