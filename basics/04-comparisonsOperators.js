@@ -72,17 +72,39 @@ console.log(2 != '2')
 
 // 15. Check whether a number is between 10 and 20 inclusive.
 
+const number = 15;
+
+const inclusive = number >= 10 && number <= 20;
+
 
 // 16. Check whether a password matches a saved password.
+
+const password = 'password'
+
+console.log(password === 'password')
 
 
 // 17. Check whether a name contains more than five characters.
 
+const name1 = 'John'
+console.log = name1 > 5;
 
 // 18. Compare two product prices to find out whether the first is cheaper.
+
+const product1 = 5;
+const product2 = 6;
+
+console.log(product1 < product2);
 
 
 // 19. Check whether a year is greater than 2000.
 
+const year = 2021;
+console.log(year > 2000);
+
 
 // 20. Check whether a person meets a minimum age requirement for driving.
+
+const aged = 18;
+
+console.log(aged >= 18);
