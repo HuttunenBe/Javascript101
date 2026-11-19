@@ -1,14 +1,40 @@
 // 1. Create a function called greetUser that prints 'Hello!' when called.
 
+const greetUser = () => {
+    console.log('Hello')
+}
+
+greetUser()
 
 // 2. Create greetPerson that accepts a name and prints a greeting.
 
+const greetWithName = (name) => {
+    console.log(`Hello ${name}`)
+}
+
+const greetWithName2 = (name) => {
+    console.log('Hello ' + name)
+}
+
+greetWithName('Anna')
+greetWithName2('Anna')
 
 // 3. Create addNumbers that accepts two numbers and returns their sum.
+
+function addNumbers(num, num2) {
+    console.log (num + num2)
+}
+
+addNumbers(1,3)
 
 
 // 4. Create subtractNumbers that accepts two numbers and returns their difference.
 
+function subtractNumbers(num, num2) {
+    console.log (num - num2)
+}
+
+subtractNumbers(5,2)
 
 // 5. Create multiplyNumbers that accepts two numbers and returns their product.
 
