@@ -1,13 +1,41 @@
 // 1. Use if to print 'Adult' when age is 18 or older.
 
+const age = 19;
+
+if (age >= 18) {
+    console.log('Over 18')
+}
+
 
 // 2. Use if/else to check whether a number is positive or not positive.
+
+const number = -10;
+
+if (number > 0) {
+    console.log('positive')
+} else {
+    console.log('negative')
+}
 
 
 // 3. Use if/else to check whether a number is even or odd.
 
+if (number % 2 === 0) {
+    console.log ('even')
+} else {
+    console.log('odd')
+}
+
 
 // 4. Check whether a person passed an exam with a score of at least 50.
+
+const score = 10;
+
+if (score >= 50) {
+    console.log('passed')
+} else {
+    console.log('failed')
+}
 
 
 // 5. Use if/else if/else to check whether a temperature is below, equal to or above zero.
