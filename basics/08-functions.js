@@ -19,13 +19,17 @@ const greetWithName2 = (name) => {
 greetWithName('Anna')
 greetWithName2('Anna')
 
+
+
+
+
 // 3. Create addNumbers that accepts two numbers and returns their sum.
 
 function addNumbers(num, num2) {
-    console.log (num + num2)
+    return num + num2
 }
 
-addNumbers(1,3)
+console.log(addNumbers(1,3))
 
 
 // 4. Create subtractNumbers that accepts two numbers and returns their difference.
@@ -38,17 +42,45 @@ subtractNumbers(5,2)
 
 // 5. Create multiplyNumbers that accepts two numbers and returns their product.
 
+function multiplyNumbers(num, num2) {
+    console.log(num * num2)
+}
+
+multiplyNumbers(1,2)
 
 // 6. Create divideNumbers that accepts two numbers and returns their quotient.
 
+function divideNumbers(num, num2) {
+    console.log(num / num2)
+}
+
+divideNumbers(2,2)
 
 // 7. Create calculateArea that accepts width and height and returns the area.
 
+function calculateArea(width, height) {
+   return width * height
+}
+
+console.log(calculateArea(10, 50))
 
 // 8. Create isAdult that accepts an age and returns a boolean.
 
+function isAdult(age) {
+    return age >= 18
+}
+
+console.log(isAdult(12))
+
 
 // 9. Create isEven that accepts a number and returns true when it is even.
+
+const isEven = (num) => {
+    if (num % 2 === 0)
+    return true
+}
+
+console.log(isEven(3))
 
 
 // 10. Create getFullName that accepts a first name and last name and returns the full name.
