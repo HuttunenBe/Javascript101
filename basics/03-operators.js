@@ -181,11 +181,19 @@ Print the result.
 
 */
 
+const score = 10;
+score += 5;
+console.log(score);
 
 /*
 
 10. Use subtraction assignment
 
+*/
+
+
+
+/*
 Create a variable called balance containing 100.
 
 Use -= to subtract 20.
@@ -194,6 +202,10 @@ Print the result.
 
 
 */
+
+const balance = 100;
+balance -= 20;
+console.log(balance);
 
 
 /*
@@ -208,6 +220,11 @@ Print the result.
 
 
 */
+
+const number = 5
+number *= 3;
+console.log(number)
+
 
 
 /*

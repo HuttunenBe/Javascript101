@@ -85,6 +85,11 @@ console.log(isEven(3))
 
 // 10. Create getFullName that accepts a first name and last name and returns the full name.
 
+const getFullName = (first, last) => {
+return first + ' ' + last
+}
+
+console.log(getFullName('Ben', 'Adams'))
 
 // 11. Create getInitials that returns the initials of a first name and last name.
 
