@@ -93,6 +93,17 @@ console.log(getFullName('Ben', 'Adams'))
 
 // 11. Create getInitials that returns the initials of a first name and last name.
 
+const getInitials = (first, last) => {
+return first[0] + last[0]
+}
+
+console.log(getInitials('Anna', 'Park'))
+
+const getInitials2 = (first, last) => {
+return first.charAt(0) + last.charAt(0)
+}
+
+console.log(getInitials2('Anna', 'Park'))
 
 // 12. Create convertToMinutes that accepts hours and returns minutes.
 
