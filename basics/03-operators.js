@@ -142,7 +142,7 @@ Print the result.
 
 */
 
-const price = 20;
+let price = 20;
 const quantity = 4; 
 
 const total = 20 * 4; 
@@ -162,7 +162,7 @@ Print the remaining amount.
 
 */
 
-const money = 100;
+let money = 100;
 const purchase = 35;
 
 const remaining = money - purchase;
@@ -181,7 +181,7 @@ Print the result.
 
 */
 
-const score = 10;
+let score = 10;
 score += 5;
 console.log(score);
 
@@ -203,7 +203,7 @@ Print the result.
 
 */
 
-const balance = 100;
+let balance = 100;
 balance -= 20;
 console.log(balance);
 
@@ -221,7 +221,7 @@ Print the result.
 
 */
 
-const number = 5
+let number = 5
 number *= 3;
 console.log(number)
 
@@ -240,6 +240,9 @@ Print the result.
 
 */
 
+let number2 = 100;
+number2 /= 4;
+console.log(number2)
 
 /*
 
@@ -253,6 +256,10 @@ Print the result.
 
 
 */
+
+let counter = 0;
+counter++;
+console.log(counter)
 
 
 /*
