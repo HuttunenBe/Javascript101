@@ -40,9 +40,26 @@ if (score >= 50) {
 
 // 5. Use if/else if/else to check whether a temperature is below, equal to or above zero.
 
+const temperature = 25;
+
+if (temperature < 0) {
+    console.log('Below')
+} else if (temperature === 0) {
+    console.log('Freezing')
+} else {
+    console.log('Above zero')
+}
 
 // 6. Check whether a password matches a saved password.
 
+const savedPassword = 'password123';
+const inputPassword = 'password123';
+
+if (inputPassword === savedPassword) {
+    console.log('Password matches')
+} else {
+    console.log('Password does not match')
+}
 
 // 7. Check whether a product is affordable when the budget is 100.
 
