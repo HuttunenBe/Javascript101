@@ -63,8 +63,26 @@ if (inputPassword === savedPassword) {
 
 // 7. Check whether a product is affordable when the budget is 100.
 
+const budget = 100;
+const productPrice = 80;
+
+if (productPrice <= budget) {
+    console.log('Affordable')
+} else {
+    console.log('Too expensive')
+}
 
 // 8. Use else if to assign a grade based on a score.
+
+const score2 = 85;
+
+if (score2 >= 90) {
+    console.log('Grade A')
+} else if (score2 >= 80) {
+    console.log('Grade B')
+} else {
+    console.log('Grade C')
+}
 
 
 // 9. Check whether a year is a leap year.
