@@ -11,9 +11,17 @@ const adult = age > 17 ? 'adult' : 'minor'
 
 // 3. Create a variable called number and check if it is even or odd.
 
+const num = 20;
+
+const evenOdd = num % 2 === 0 ? 'even' : 'odd'
 
 
 // 4. Create a variable called isLoggedIn and display a welcome message or login message.
+
+const isLoggedIn = true;
+
+const message = isLoggedIn === true ? 'Welcome' : 'Login'
+
 
 // 5. Create a variable called number and check if it is greater than 100 or not.
 
