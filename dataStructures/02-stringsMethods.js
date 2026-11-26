@@ -1,17 +1,29 @@
 // 1. Create a string containing your full name and print its length.
 
+const fullname = 'Beniitta Huttunen'
+
+console.log(fullname.length)
 
 // 2. Convert a string to uppercase using toUpperCase().
 
+const string = 'Hello'
+
+console.log(string.toUpperCase())
 
 // 3. Convert a string to lowercase using toLowerCase().
+
+console.log(string.toLowerCase())
 
 
 // 4. Remove whitespace from the beginning and end of a string using trim().
 
+console.log(string.trim())
+
 
 // 5. Use includes() to check whether a sentence contains a specific word.
 
+const sentence = 'Hello Javascript and the world'
+console.log(sentence.includes('Hello'))
 
 // 6. Use startsWith() to check how a string begins.
 
@@ -56,3 +68,5 @@
 
 
 // 20. Create a function that accepts a sentence and returns its word count.
+
+// 21. Reverse a string
