@@ -125,9 +125,25 @@ const getLargerNumber = (num, num2) => {
   }
 };
 
+
+
+
 // 15. Create a function with a default parameter for a user's country.
 
+function country(country = 'Finland') {
+    return country
+}
+
+console.log(country())
+console.log(country('Portugal'))
+
 // 16. Create an arrow function that accepts a name and returns a greeting.
+
+const greeting = (name) => {
+    return `Hello ${name}`
+}
+
+console.log(greeting('Beniitta'))
 
 // 17. Create a function expression that accepts a number and returns its square.
 

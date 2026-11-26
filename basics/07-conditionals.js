@@ -94,6 +94,7 @@ if (score2 >= 90) {
 // 11. Use a ternary operator to check whether a person can vote.
 
 
+
 // 12. Use a ternary operator to print whether a number is positive or negative.
 
 
