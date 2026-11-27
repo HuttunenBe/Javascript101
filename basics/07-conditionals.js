@@ -87,10 +87,28 @@ if (score2 >= 90) {
 
 // 9. Check whether a year is a leap year.
 
+const year = 2020;
+
+if ((year % 4 === 0 && year % 100 !== 0) || year % 400 === 0) {
+    console.log('Leap year')
+} else {
+    console.log('Not a leap year')
+}
 
 // 10. Use conditionals to assign a child, adult or senior ticket category based on age.
 
+const age2 = 65;
+let ticket;
 
+if (age2 < 18) {
+    ticket = 'Child';
+} else if (age2 < 65) {
+    ticket = 'Adult';
+} else {
+    ticket = 'Senior';
+}
+
+console.log(ticket);
 // 11. Use a ternary operator to check whether a person can vote.
 
 

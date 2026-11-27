@@ -147,6 +147,7 @@ console.log(greeting('Beniitta'))
 
 // 17. Create a function expression that accepts a number and returns its square.
 
+
 // 18. Create countCharacters that accepts a string and returns its length.
 
 // 19. Create getFirstItem that accepts an array and returns its first item.
