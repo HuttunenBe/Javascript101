@@ -97,10 +97,6 @@ const getInitials2 = (first, last) => {
 
 console.log(getInitials2("Anna", "Park"));
 
-
-
-
-
 // 12. Create convertToMinutes that accepts hours and returns minutes.
 
 function convertToMinutes(hours) {
@@ -118,38 +114,58 @@ const calculateDiscount = (price, percent) => {
 // 14. Create getLargerNumber that accepts two numbers and returns the larger one.
 
 const getLargerNumber = (num, num2) => {
-    if (num > num2) {
-      return num
-    } else {
-        return num2
+  if (num > num2) {
+    return num;
+  } else {
+    return num2;
   }
 };
 
-
-
-
 // 15. Create a function with a default parameter for a user's country.
 
-function country(country = 'Finland') {
-    return country
+function country(country = "Finland") {
+  return country;
 }
 
-console.log(country())
-console.log(country('Portugal'))
+console.log(country());
+console.log(country("Portugal"));
 
 // 16. Create an arrow function that accepts a name and returns a greeting.
 
 const greeting = (name) => {
-    return `Hello ${name}`
-}
+  return `Hello ${name}`;
+};
 
-console.log(greeting('Beniitta'))
+console.log(greeting("Beniitta"));
 
 // 17. Create a function expression that accepts a number and returns its square.
 
+const square = function (number) {
+  return number * number;
+};
+
+console.log(square(5));
 
 // 18. Create countCharacters that accepts a string and returns its length.
 
+const countChar = (string) => {
+  return string.length;
+};
+
+console.log(countChar("Hello"));
+
 // 19. Create getFirstItem that accepts an array and returns its first item.
 
+function getFirstItem(array) {
+  return array[0];
+}
+
+console.log(getFirstItem(["banana", "apple"]));
+
 // 20. Create calculateAverage that accepts three numbers and returns their average.
+
+const calculateAverage = (num, num2, num3) => {
+  return (num + num2 + num3) / 3;
+};
+
+console.log(calculateAverage(1, 2, 5));
