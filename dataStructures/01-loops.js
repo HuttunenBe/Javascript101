@@ -6,6 +6,9 @@ Use a for loop to print numbers from 1 to 10.
 
 */
 
+for (let i = 1; i <= 10; i++){
+    console.log(i)
+}
 
 /*
 42. Count backwards
@@ -13,6 +16,10 @@ Use a for loop to print numbers from 1 to 10.
 Use a for loop to print numbers from 10 down to 1.
 
 */
+
+for (let i = 10; i >= 1; i++){
+    console.log(i)
+}
 
 
 /*
@@ -22,7 +29,18 @@ Use a for loop to print all even numbers between 1 and 20.
 
 Hint: Use the % operator.
 
+Operator	Meaning
+i++	Increase by 1
+i--	Decrease by 1
+i += 2	Increase by 2
+i <= 5	Less than or equal to 5
+i >= 5	Greater than or equal to 5
+
 */
+
+for (let i = 2; i <= 20; i += 2){
+    console.log(i)
+}
 
 
 /*
@@ -31,6 +49,10 @@ Hint: Use the % operator.
 Use a for loop to print all odd numbers between 1 and 20.
 
 */
+
+for (let i = 1; i <= 20; i += 2){
+    console.log(i)
+}
 
 
 /*

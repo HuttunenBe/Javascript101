@@ -28,6 +28,8 @@ console.log(sentence.includes('Hello'))
 // 6. Use startsWith() to check how a string begins.
 
 
+
+
 // 7. Use endsWith() to check how a string ends.
 
 
