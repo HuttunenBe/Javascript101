@@ -93,11 +93,11 @@ const person2 = {
   lastname: "Wick",
 
   getFullName2() {
-    return this.firstName + " " + this.lastname;
+    return this.firstname + " " + this.lastname;
   },
 };
 
-console.log(person2(getFullName2()));
+console.log(person2.getFullName2());
 
 // 12. Create an object containing another object as a property.
 
@@ -111,7 +111,7 @@ const object = {
   },
 };
 
-console.log(person.address.city);
+console.log(object.address.city);
 
 // 13. Create an object containing an array of favourite foods.
 
@@ -120,7 +120,7 @@ const favoriteFoods = {
 };
 
 console.log(favoriteFoods.foods);
-console.log(favoriteFoods(foods[0]));
+console.log(favoriteFoods.foods[0]);
 
 // 14. Use Object.keys() to get an array of an object's keys.
 
@@ -157,7 +157,7 @@ console.log("age" in animal);
 // 18. Use Object.hasOwn() to check whether an object owns a property.
 
 console.log(Object.hasOwn(animal, "name"));
-console.log(Object.hasown(animal, "age"));
+console.log(Object.hasOwn(animal, "age"));
 
 // 19. Loop through an object's properties using for...in.
 
