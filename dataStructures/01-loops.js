@@ -1,3 +1,77 @@
+// 1. Print numbers from 1 to 10.
+
+
+
+
+// 2. Print numbers from 10 to 1.
+
+
+
+
+// 3. Print even numbers from 1 to 20.
+
+
+
+
+// 4. Print odd numbers from 1 to 15.
+
+
+
+
+// 5. Print "Hello" 5 times.
+
+
+
+
+// 6. Calculate the sum of numbers from 1 to 10.
+
+let sum = 0;
+
+for (let i = 1; i <= 10; i++){
+    sum = sum + i
+}
+
+console.log(sum);
+
+// 7. Loop through an array and print every name.
+
+const names2 = ['John', 'Anna', 'Mike', 'Sara'];
+
+for (let i = 0; i < names2.length; i++){
+    console.log(names2[i])
+}
+
+
+// 8. Loop through an array and print every second value.
+
+const numbers = [10, 20, 30, 40, 50, 60];
+
+for (let i = 0; i < numbers.length; i+= 2){
+    console.log(numbers[i])
+}
+
+
+// 9. Find the largest number in an array.
+
+
+const values = [5, 12, 3, 25, 8];
+
+let largest = values[0]
+
+for (let i = 0; i < values.length; i++){
+    if (values[i] > largest) {
+        largest = values[i]
+    }
+    
+} console.log(largest)
+
+
+// 10. Count how many numbers in an array are greater than 10.
+
+const numbers2 = [5, 15, 8, 20, 30, 2];
+
+
+
 
 /*
 41. Count from 1 to 10
@@ -530,3 +604,70 @@ Print the number.
 
 
 // 20. Use for...in to print every key and value in a person object.
+
+
+
+
+
+
+// 1. Use a for loop to print numbers from 1 to 5.
+
+for (let i = 1; i <= 5; i++){
+    console.log(i)
+}
+
+// 2. Use a while loop to print numbers from 1 to 5.
+
+let i = 1;
+
+while (i <= 5) {
+    console.log(i)
+    i++
+}
+
+
+// 3. Use a do...while loop to print numbers from 1 to 5.
+
+let ii = 1 
+
+do {
+    console.log(ii);
+    ii++
+} while (ii <=5)
+
+
+// 4. Use a for...of loop to print every name in an array.
+
+const names = ['John', 'Anna', 'Mike']
+
+for (const name of names) {
+    console.log(name)
+};
+
+
+// 5. Use a for...in loop to print every property name in an object.
+
+const person = {
+    name: 'John',
+    age: 25,
+    city: 'Lisbon'
+};
+
+for (const key in person) {
+    console.log(key);
+}
+
+
+// 6. Use a for loop to print even numbers from 1 to 10.
+
+
+// 7. Use a while loop to count backwards from 5 to 1.
+
+
+// 8. Use a for...of loop to print every number in an array.
+
+
+// 9. Use a for...in loop to print every property and value in an object.
+
+
+// 10. Use a do...while loop to print "Hello" 3 times.

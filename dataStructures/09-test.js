@@ -71,7 +71,7 @@ function longestWord(arr) {
     return Math.max(...arr)
 }
 
-console.log(longestWord[2, 3, 4, 5,])
+console.log(longestWord[2, 3, 4, 5])
 
 
 
