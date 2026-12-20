@@ -1,17 +1,50 @@
 // 21. Create an object called car with brand, model and year properties.
 
+const car = {
+  brand: "Toyota",
+  model: "Unit",
+  year: 1994,
+};
+
 // 22. Access the model property using bracket notation and store it in a variable.
+
+const carModel = car["model"];
+console.log(carModel);
 
 // 23. Change the car's year property and print the updated object.
 
+car.year = 2025;
+car.brand = "Audi";
+car.model = "xx";
+console.log(car);
+
 // 24. Check if the car object has a color property using the in operator.
+
+console.log("color" in car);
+console.log("brand" in car);
+console.log("year" in car);
 
 // 25. Add a color property to the car object only if it doesn't already exist.
 
+car.color = "black";
+
+if (!("color" in car)) {
+  car.color = "blue";
+}
+
 // 26. Create an object called student with name and grades properties.
+
+const student = {
+    name: 'Helene',
+    grade: [95, 45, 23]
+}
+
+
 // The grades property should contain an array of three numbers.
 
 // 27. Print the student's second grade.
+
+console.log(student(grade[1]))
 
 // 28. Calculate and print the average of the student's grades using reduce().
 

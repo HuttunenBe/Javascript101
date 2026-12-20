@@ -32,6 +32,10 @@ console.log(person2(fullname()));
 
 // 4. Create an object with an age property and a method that prints this.age.
 
+person3 = {
+  
+}
+
 // 5. Create an object with a city property and a method that prints "I live in [city]" using this.city.
 
 // 6. Create an object with a name property and a method called introduce that prints "Hello, my name is [name]".
