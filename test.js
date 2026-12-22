@@ -22,9 +22,9 @@ const isPalindrome = string === string.split('').reserve().join('')
 // Input: [1, 2, 2, 3, 3, 3] -> Output: [1, 2, 3]
 // Bonus: do it with and without Set
 
-const numbers = [1, 2, 2, 3, 3, 3];
+const numbers3 = [1, 2, 2, 3, 3, 3];
 
-const uniqueNumbers = [...new Set(numbers)]; // set only unique values 
+const uniqueNumbers3 = [...new Set(numbers)]; // set only unique values 
 
 console.log(uniqueNumbers);
 
@@ -46,7 +46,7 @@ const min = Math.min(...array)
 
 // 6. Sum and average of an array
 // Input: [1, 2, 3, 4] -> Sum: 10, Average: 2.5
-// Edge case: empty array
+
 
 
 // 7. Count character / word frequency

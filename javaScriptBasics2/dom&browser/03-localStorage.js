@@ -1,28 +1,45 @@
 // 1. Save your name in localStorage using setItem().
 
+localStorage.setItem('name', 'Beniitta');
 
 // 2. Read your saved name from localStorage using getItem().
 
+const name = localStorage.getItem('name');
+console.log(name);
 
 // 3. Save your age as a string in localStorage and read it back.
 
+localStorage.setItem('age', '32')
+const age = localStorage.getItem('age')
+console.log(age)
 
 // 4. Remove one saved item using removeItem().
+
+localStorage.removeItem('age')
 
 
 // 5. Clear all localStorage items using clear().
 
+localStorage.clear()
+
 
 // 6. Save a favourite colour and display it on the page after reading it from localStorage.
+
+localStorage.setItem('color', 'blue')
 
 
 // 7. Save a number as a string and convert it back into a number when reading it.
 
+localStorage.setItem('number', '42');
+const number = parseInt(localStorage.getItem('number'));
 
 // 8. Save an array of favourite foods by converting it to JSON first.
 
+const foods = ['pizza', 'sushi', 'tacos'];
+localStorage.setItem('foods', JSON.stringify(foods));
 
 // 9. Read the saved foods array and convert it back using JSON.parse().
+
 
 
 // 10. Save an object representing a user in localStorage using JSON.stringify().

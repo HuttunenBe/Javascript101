@@ -48,6 +48,7 @@ console.log(student(grade[1]))
 
 // 28. Calculate and print the average of the student's grades using reduce().
 
+
 // 29. Create an object called user with firstName, lastName and age.
 // Add a method called introduce that returns a sentence using the object's properties.
 
