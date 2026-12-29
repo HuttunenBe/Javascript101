@@ -49,9 +49,21 @@ const greaterEqual = numbers.filter((num) => num >= 5);
 
 // 11. Use reduce() to calculate the sum of all numbers.
 
+const summ = numbers.reduce((total, num) => {
+  return total + num;
+}, 0);
+
 // 12. Use reduce() to calculate the product of all numbers.
 
+const products = numbers.reduce((total, num) => {
+  return total * num;
+}, 1);
+
 // 13. Use reduce() to find the largest number.
+
+const products2 = numbers.reduce((largest, num) => {
+  return Math.max(max, num);
+}, numbers[0]);
 
 // 14. Use reduce() to find the smallest number.
 
@@ -61,10 +73,26 @@ const greaterEqual = numbers.filter((num) => num >= 5);
 
 // 16. Use forEach() to print every number.
 
+const every = numbers.forEach((num) => {
+  console.log(num);
+});
+
 // 17. Use forEach() to print every number multiplied by 2.
 
+const multiplty = numbers.forEach((num) => {
+  console.log(num * 2);
+});
+
 // 18. Use forEach() to print only the numbers greater than 5.
+
+const greater2 = numbers.forEach((num) => {
+  console.log(num > 5);
+});
 
 // 19. Use forEach() to calculate and print the square of every number.
 
 // 20. Use forEach() to print each number with the text "Number: " before it.
+
+const print2 = numbers.forEach((num) => {
+  console.log("Number" + num);
+});
