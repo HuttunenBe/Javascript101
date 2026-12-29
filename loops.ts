@@ -1,133 +1,70 @@
-// 1. Multiply every number by 2.
-// Input: [1, 2, 3, 4]
-// Output: [2, 4, 6, 8]
+// Use this array for tasks 1–20
+const numbers10 = [2, 5, 8, 10, 3, 7, 12, 4];
 
-const numbers: number [] = [1, 5, 6, 3]
+// MAP
 
-const mapped = numbers.map(number => number * 2)
+// 1. Use map() to multiply every number by 2.
 
+numbers10.map((num) => num * 2);
 
-// 2. Convert all names to uppercase.
-// Input: ['anna', 'john', 'mike']
-// Output: ['ANNA', 'JOHN', 'MIKE']
+// 2. Use map() to add 5 to every number.
 
-const names3: string[] = ['Anna', 'John']
-const mapped2 = names3.map(name => name.toLocaleUpperCase())
+numbers10.map((num) => num + 5);
 
+// 3. Use map() to convert every number into a string.
 
-// 3. Get the length of each word.
-// Input: ['cat', 'elephant', 'dog']
-// Output: [3, 8, 3]
+numbers.map((num) => num.toString());
 
-const animals = ['cat', 'elephant']
-const mapped3 = animals.map(animal => animal.length)
+// 4. Use map() to calculate the square of every number.
 
+numbers.map((num) => num * num);
 
-// 4. Add 10 to every number.
-// Input: [5, 10, 15]
-// Output: [15, 20, 25]
+// 5. Use map() to create a new array where every number is multiplied by 10.
 
-const numbers5 = [3, 6, 4, 2]
-const mapped4 = numbers5.map(num => num + 10)
+numbers.map((num) => num * 10);
 
-// 5. Get only numbers greater than 10.
-// Input: [5, 12, 3, 20, 15]
-// Output: [12, 20, 15]
+// FILTER
 
-const filtered = numbers5.filter(num => num > 10)
+// 6. Use filter() to get only even numbers.
 
-// 6. Get only even numbers.
-// Input: [1, 2, 3, 4, 5, 6]
-// Output: [2, 4, 6]
+const evenNumbers = numbers.filter((num) => num % 2 === 0);
 
-const filtered2 = numbers5.filter(num => num % 2 === 0)
+// 7. Use filter() to get only odd numbers.
 
-// 7. Get names that have more than 4 characters.
-// Input: ['Anna', 'Michael', 'John', 'Jessica']
-// Output: ['Michael', 'Jessica']
+const oddNumbers = numbers.filter((num) => num % 3 === 0);
 
-const filtered3 = animals.filter(animal => animal.length > 4)
+// 8. Use filter() to get numbers greater than 5.
 
+const greater = numbers.filter((num) => num > 5);
 
-// 8. Get only products that cost less than 10.
-// Input: [5, 15, 8, 20, 3]
-// Output: [5, 8, 3]
+// 9. Use filter() to get numbers smaller than 8.
 
-const products2 = [{
-    name: 'playstation',
-    price: 200
-}, {
-    name: 'tv',
-    price: 1000
-}]
+const smaller = numbers.filter((num) => num < 8);
 
-const filtered4 = products2.filter(product => product.price < 10)
+// 10. Use filter() to get numbers greater than or equal to 5.
 
-// 9. Calculate the sum of all numbers.
-// Input: [1, 2, 3, 4]
-// Output: 10
+const greaterEqual = numbers.filter((num) => num >= 5);
 
-const reduced = numbers5.reduce((total, number) => total + number, 0)
+// REDUCE
 
+// 11. Use reduce() to calculate the sum of all numbers.
 
-// 10. Calculate the total price.
-// Input: [10, 20, 30]
-// Output: 60
+// 12. Use reduce() to calculate the product of all numbers.
 
-const reduced2 = numbers5.reduce((total, price) => total + price, 0)
+// 13. Use reduce() to find the largest number.
 
+// 14. Use reduce() to find the smallest number.
 
+// 15. Use reduce() to count how many numbers are in the array.
 
-// 11. Find the biggest number.
-// Input: [5, 12, 3, 20, 8]
-// Output: 20
+// FOREACH
 
-const filtered5 = numbers5.reduce((max, number) => {
-    return number > max ? number : max
-}, 0)
+// 16. Use forEach() to print every number.
 
+// 17. Use forEach() to print every number multiplied by 2.
 
+// 18. Use forEach() to print only the numbers greater than 5.
 
-// 12. Print every name in the console.
-// Input: ['Anna', 'John', 'Mike']
+// 19. Use forEach() to calculate and print the square of every number.
 
-const foreach2 = names3.forEach((name) => {
-    console.log(name)
-})
-
-
-// 13. Print every number multiplied by 2.
-// Input: [2, 4, 6, 8]
-
-
-const foreach3 = numbers.forEach((number) => {
-    console.log(number * 2)
-})
-
-
-
-// 14. Print every product name and price.
-// Input:
-const products5 = [
-    { name: 'Apple', price: 2 },
-    { name: 'Milk', price: 3 },
-    { name: 'Bread', price: 4 }
-];
-
-const foreach = products5.forEach((product) => {
-    console.log(product.name, product.price)
-})
-
-// 15. Get the names of all users who are over 18.
-// Input:
-const users5 = [
-    { name: 'Anna', age: 16 },
-    { name: 'John', age: 25 },
-    { name: 'Mike', age: 17 },
-    { name: 'Sarah', age: 30 }
-];
-
-const over18 = users5.filter(user => user.age > 17 )
-
-// Output: ['John', 'Sarah']
-// Hint: Use filter() and map()
+// 20. Use forEach() to print each number with the text "Number: " before it.

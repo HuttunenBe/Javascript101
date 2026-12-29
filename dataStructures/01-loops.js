@@ -143,6 +143,9 @@ Example:
 */
 
 
+
+
+
 /*
 46. Calculate a total
 
@@ -671,3 +674,51 @@ for (const key in person) {
 
 
 // 10. Use a do...while loop to print "Hello" 3 times.
+
+
+
+// 1. Print numbers from 1 to 10.
+ 
+for (let i = 1; i <= 10; i++){
+    console.log(i)
+}
+
+// 2. Print numbers from 10 down to 1.
+ 
+
+
+ // 3. Print all even numbers from 1 to 20.
+
+ // 4. Print all odd numbers from 1 to 20.
+
+ // 5. Calculate the sum of numbers from 1 to 10.
+
+ // 6. Print the multiplication table of 5 (from 1 to 10).
+
+ // 7. Count how many numbers are between 1 and 100 that are divisible by 5.
+
+ // 8. Calculate the sum of all even numbers from 1 to 50.
+
+ // 9. Use a loop to find the largest number in an array.
+
+ // 10. Use a loop to find the smallest number in an array.
+
+ // 11. Count how many times the letter "a" appears in a string.
+
+ // 12. Reverse a string using a loop.
+
+ // 13. Calculate the factorial of a number.
+
+ // 14. Calculate the average of numbers in an array.
+
+ // 15. Print each item in an array using a for loop.
+
+ // 16. Count how many positive numbers are in an array.
+
+ // 17. Create a new array containing only even numbers from an existing array.
+
+ // 18. Check if a number is prime.
+
+ // 19. Check if a word is a palindrome.
+
+ // 20. Print the Fibonacci sequence (first 10 numbers).

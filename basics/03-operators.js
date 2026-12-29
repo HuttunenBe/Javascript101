@@ -275,6 +275,9 @@ Print the result.
 
 */
 
+let counter2 = 10;
+counter2--;
+console.log(counter2);
 
 /*
 
