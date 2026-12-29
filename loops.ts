@@ -96,3 +96,11 @@ const greater2 = numbers.forEach((num) => {
 const print2 = numbers.forEach((num) => {
   console.log("Number" + num);
 });
+
+
+
+
+
+
+
+const names = people.map(())
