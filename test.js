@@ -230,13 +230,22 @@ smallest = Math.min(...array)
 // Input: "hello", "e"
 // Output: true
 
+function spesific(str, letter) {
+    return str.includes(letter)
+}
+
 // 12. Count how many numbers are in an array
 // Input: [1, 2, 3, 4, 5]
 // Output: 5
 
+
+
 // 13. Remove spaces from a string
 // Input: "hello world"
 // Output: "helloworld"
+
+const sringy = 'Hello world'
+const removeSpace = sringy.
 
 // 14. Find the sum of an array
 // Input: [1, 2, 3, 4]
@@ -246,13 +255,21 @@ smallest = Math.min(...array)
 // Input: "madam"
 // Output: true
 
+const palidromeword = 'madam'
+
+const isPalindromeOrNot = isPalindrome === isPalindrome.split('').reverse().join('')
+
 // 16. Get only even numbers from an array
 // Input: [1, 2, 3, 4, 5, 6]
 // Output: [2, 4, 6]
 
+const evenNumbers = array.filter((a) => a % 2 === 0)
+
 // 17. Capitalize every word
 // Input: "hello big world"
 // Output: "Hello Big World"
+
+
 
 // 18. Count vowels in a string
 // Input: "hello"
